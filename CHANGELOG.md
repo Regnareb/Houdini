@@ -1,3 +1,21 @@
+## v0.4.2 | <sup><sub><sup><sub>2026/12/02
+
+- Add background images to Network Panes by drag and dropping any compatible image with Ctrl/Shift/Alt pressed
+- Add background image by Copy an image in the explorer and pasting it (Ctrl+V) in a Network Pane (new preference)
+- Drag and drop a .hip file with the Ctrl key pressed merge the file in the scene instead of opening it
+- Add a right click action on selected nodes to save them as cpio/hip
+- Add a new tool "Paste and Connect to Selected": paste the clipboard nodes under each selected node and connect the top nodes of each pasted block to that selected node.
+- Improve Paste Object Merge with relative paths and add path to existing selected Object Merge nodes
+- **Disabled animated badges by default** since it may be causing problems with callbacks and locked nodes
+- Toggle Dependency Links (Ctrl+D) can now cycle between 2 modes instead of the default 3
+- Add help text to shelf tools
+- Changed Compact desktop to display Geometry Spreadsheet instead of Scene Graph
+- Add more granularity (hourly and daily) in the stats of nodes creation
+- Better undo implementation for some tools
+- Improve things under the hood for more reliability, complete overhaul of the Preferences
+- Rename ready.py to uiready.py to prevent launching scripts in headless mode
+
+
 ## v0.4.1 | <sup><sub><sup><sub>2026/09/13
 
 - The tool preferences are correctly applied now

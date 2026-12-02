@@ -208,6 +208,43 @@
                 <div id="changelogs" class="row">
                     <div class="col-lg-4">
                         <div class="mx-auto mb-5 mb-lg-0">
+                            <h5>v0.4.2</h5>
+                            <ul class="font-weight-light mb-0">
+                                <li>Add background images to Network Panes by drag and dropping any compatible image with Ctrl/Shift/Alt pressed</li>
+                                <li>Add background image by Copy an image in the explorer and pasting it (Ctrl+V) in a Network Pane (new preference)</li>
+                                <li>Drag and drop a .hip file with the Ctrl key pressed merge the file in the scene instead of opening it</li>
+                                <li>Add a right click action on selected nodes to save them as cpio/hip</li>
+                                <li>Add a new tool "Paste and Connect to Selected": paste the clipboard nodes under each selected node and connect the top nodes of each pasted block to that selected node.</li>
+                                <li>Improve Paste Object Merge with relative paths and add path to existing selected Object Merge nodes</li>
+                                <li>Disabled animated badges by default since it may be causing problems with callbacks and locked nodes</li>
+                                <li>Toggle Dependency Links (Ctrl+D) can now cycle between 2 modes instead of the default 3</li>
+                                <li>Add help text to shelf tools</li>
+                                <li>Changed Compact desktop to display Geometry Spreadsheet instead of Scene Graph</li>
+                                <li>Add more granularity (hourly and daily) in the stats of nodes creation</li>
+                                <li>Better undo implementation for some tools</li>
+                                <li>Improve things under the hood for more reliability, complete overhaul of the Preferences</li>
+                                <li>Rename ready.py to uiready.py to prevent launching scripts in headless mode</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="mx-auto mb-5 mb-lg-0">
+                            <h5>v0.4.1</h5>
+                            <ul class="font-weight-light mb-0">
+                                <li>The tool preferences are correctly applied now</li>
+                                <li>Completely rewrite the "Animated Badge": it's way more reliable and the background network images are not saved in the .hip files anymore</li>
+                                <li>Fix the shortcut of "Toggle Update Mode"</li>
+                                <li>Fix the "set specific Desktop" on open file</li>
+                                <li>The "compact" desktop is even more compact while having more stowed panels available by default : Tree View (left), Scene Graph Tree (bottom), Parameters (right)</li>
+                                <li>Install the tools in the 'package' folder instead of the root of Houdini's preferences</li>
+                                <li>Show full changelog when installing the tool</li>
+                                <li>Add links to qLib and aeLib websites in the First Launch UI</li>
+                                <li>Fixed regression in Houdini 21 for First Launch UI</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-lg-4">
+                        <div class="mx-auto mb-5 mb-lg-0">
                             <h5>v0.4.0</h5>
                             <ul class="font-weight-light mb-0">
                                 <li>Add Houdini 22 compatibility</li>
